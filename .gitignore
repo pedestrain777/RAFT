@@ -1,8 +1,52 @@
+# --------------- 模型权重格式 ---------------
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.h5
+*.pb
+*.onnx
+*.safetensors
+
+# --------------- 存放模型的目录 ---------------
+models/
+checkpoints/
+weights/
+flolpips/weights/
+
+# --------------- 输出目录 ---------------
+output/
+results/
+logs/
+interpolation_outputs/
+output_flows/
+*.log
+
+# --------------- 数据集目录 ---------------
+dataset/
+data/
+datasets/
+
+# --------------- Python环境/缓存 ---------------
+venv/
+conda_env/
+pytorch_env/
+__pycache__/
 *.pyc
-*.egg-info
-dist
-datasets
-pytorch_env
-models
-build
-correlation.egg-info
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+*.egg-info/
+correlation.egg-info/
+
+# --------------- 其他 -------------
+*.tmp
+*.swp
+*.zip
+*.tar.gz
+.DS_Store
+.vscode/
+.idea/
+build/
+dist/
